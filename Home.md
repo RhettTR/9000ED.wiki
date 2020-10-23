@@ -63,6 +63,7 @@ A Nikon Super CoolScan 9000 ED Film Scanner. A FH-869S Brownie Strip Film
 holder. A filmstrip of three 6x6 cm color positive images.
 
 lsscsi must be installed (sudo apt install lsscsi).
+
 convert must be installed (sudo apt install imagemagick-6.q16).
  
 
@@ -105,6 +106,7 @@ A FH-869S Brownie Strip Film holder. A filmstrip of three 6x6 color
 positive images.
 
 lsscsi must be installed (sudo apt install lsscsi).
+
 convert must be installed (sudo apt install imagemagick-6.q16).
  
 
