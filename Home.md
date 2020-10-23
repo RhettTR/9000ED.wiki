@@ -7,6 +7,41 @@ Note that the source code for version 0.1 has been deleted.
 All comments, help and advice are of course welcome.
 
 
+**Version 0.4**
+
+DESIGN:
+
+Making a positive out of a negative. The Nikon 9000ED only makes 16-bit 
+3-color or 1-color scans. Code is needed to invert a scan of a negative 
+to a positive. In the case of a color-negative it is first necessary to 
+do a white-point, then invert. Color-negative film is made for paper 
+copies which are more sensitive to blue light, hence the red/orange 
+tint of color-negative film that has to be removed.
+
+REQUIREMENTS:
+
+A Nikon Super CoolScan 9000 ED Film Scanner. A FH-869S Brownie Strip Film 
+holder. A filmstrip of three 6x6 cm images.
+
+lsscsi must be installed (sudo apt install lsscsi).
+convert must be installed (sudo apt install imagemagick-6.q16).
+
+DEVELOPMENT:
+
+Completed the full implementation of color negative and BW scans.
+Making 8-bit output.
+
+Screen shot of Scan 0.4 [here](https://www.minpic.net/i/b4iu/1iczuk).
+
+TODO:
+
+The main concern now is to make the scan as fast as the Nikon driver. This 
+likely means implementing 3-line scan for 4000 dpi. Contrast for scanned
+images also needs tweeking. In theory all one needs is the basic raw 16-bit
+scan of the Nikon 9000ED. The rest, even gamma, can be done in an advanced
+image editor like GIMP or Photoshop. I have been surprised at how much 
+client-side development is needed to automate gamma, white-point, inverting 
+and contrast. 
 
 
 **Version 0.3**
