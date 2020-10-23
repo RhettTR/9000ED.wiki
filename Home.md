@@ -1,10 +1,52 @@
 ### Welcome to the 9000ED wiki!
 
-Here are the comments for the versions, each with DESIGN, DEVELOPMENT,  and TODO.
+Here are the comments for the versions, each with DESIGN, DEVELOPMENT, REQUIREMENTS and TODO.
 
-Note that source code for version 0.1 has been deleted.
+Note that the source code for version 0.1 has been deleted.
 
 All comments, help and advice are of course welcome.
+
+
+
+
+**Version 0.3**
+
+DESIGN:
+
+The first design of the final GUI with a menu bar, a tool bar and internal 
+frames.
+
+The whole work flow from thumbs to a final 8964x8964 scan is now in place.
+
+
+REQUIREMENTS:
+
+*** WARNING: Do not use this software unless the requirements are met ***
+
+A Nikon Super CoolScan 9000 ED Film Scanner. A FH-869S Brownie Strip Film 
+holder. A filmstrip of three 6x6 cm color positive images.
+
+lsscsi must be installed (sudo apt install lsscsi).
+convert must be installed (sudo apt install imagemagick-6.q16).
+ 
+
+DEVELOPMENT:
+
+Improved splitting functionality including calculation of base black. 
+New calculation of gamma. The whole development of the JAVA GUI including 
+a customized menu bar. Full scan functionality including an exposure 
+value (EV) calculation based on the preview. Saving the scanned TIFF file.
+
+
+TODO:
+
+Manual adjustment of offset.
+Manual adjustment of exposure value.
+Implement 8-bit scans.
+Implement BW and color negative scans.
+Work with the contrast functionality (image processing).
+Make scans with different dpi.
+Improve scaling and scrolling of the scan.
 
 
 **Version 0.2**
@@ -21,7 +63,7 @@ a log window and buttons to activate the scanning. For the moment the
 contrast functionality is separated from the scanning functionality.
 
 
-PREREQUESTS:
+REQUIREMENTS:
 
 A FH-869S Brownie Strip Film holder. A filmstrip of three 6x6 color 
 positive images.
@@ -49,8 +91,9 @@ be able to save the content of this window as a TIFF file.
 3-line scanning must be implemented. More checks that values and offsets 
 are legal and within bounds.
 
+
 **Version 0.1**
-<br />
+
 DESIGN:
 
 The very first simple GUI, written in JAVA. It is a Apache NetBeans IDE 11.2 project.
@@ -66,7 +109,7 @@ C programs asynchronously. The communication between JAVA and the C programs hap
 by arguments to the programs and files/exit-codes/outputs from the programs.
 
 
-PREREQUESTS:
+REQUIREMENTS:
 
 A Nikon Super CoolScan 9000 ED Film Scanner with a FH-869S Brownie Strip Film holder.
 A filmstrip of three 6x6 (cm) images.
